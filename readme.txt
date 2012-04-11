@@ -4,7 +4,7 @@ Donate link: http://www.itthinx.com/plugins/affiliates
 Tags: ads, advertising, affiliate, affiliate marketing, affiliate plugin, affiliate tool, affiliates, bucks, contact form, crm, earn money, e-commerce, lead, link, marketing, money, online sale, order, partner, referral, referral links, referrer, shopping cart, sales, site, track, transaction, wordpress
 Requires at least: 3.0
 Tested up to: 3.3.1
-Stable tag: 1.3.6
+Stable tag: 1.3.7
 
 The Affiliates plugin provides the right tools to maintain an Affiliate Marketing Program.
 
@@ -32,6 +32,18 @@ These integrations are based on the Affiliates plugin and can be downloaded dire
 - Integration with [eShop](http://wordpress.org/extend/plugins/eshop) : [Download](http://wordpress.org/extend/plugins/affiliates-eshop-light) | [Plugin page](http://www.itthinx.com/plugins/affiliates-eshop-light)
 - Integration with [Jigoshop](http://wordpress.org/extend/plugins/jigoshop) : [Download](http://wordpress.org/extend/plugins/affiliates-jigoshop-light) | [Plugin page](http://www.itthinx.com/plugins/affiliates-jigoshop-light)
 - Integration with [WooCommerce](http://wordpress.org/extend/plugins/woocommerce) : [Download](http://wordpress.org/extend/plugins/affiliates-woocommerce-light) | [Plugin page](http://www.itthinx.com/plugins/affiliates-woocommerce-light)
+
+**Extensions / Integrations with Affiliates Pro**
+
+Extended integrations are available:
+[for Contact Form 7](http://www.itthinx.com/plugins/affiliates-pro-contact-form-7),
+[for eShop](http://www.itthinx.com/plugins/affiliates-eshop),
+[for Jigoshop](http://www.itthinx.com/plugins/affiliates-jigoshop),
+[for PayPal](http://www.itthinx.com/plugins/affiliates-pro-paypal),
+[for s2Member](http://www.itthinx.com/plugins/affiliates-s2member),
+[for WooCommerce](http://www.itthinx.com/plugins/affiliates-woocommerce)
+and [for WP e-Commerce](http://www.itthinx.com/plugins/affiliates-wp-e-commerce)
+
 
 **Features**
 
@@ -234,7 +246,13 @@ Remember to use HTML entities for < and >.
 
 = How can I show affiliates information about their performance? =
 
+Detailed information on this is available on the [Affiliates Documentation](http://www.itthinx.com/documentation/affiliates/) pages.
+
 Note: You can create a page and embed a shortcode manually, or you can go to _Affiliates > Options_ and **press the _Generate_ button which will create the default Affiliate Area**.
+
+The number of hits on an affiliate's link can be shown with the [affiliates_hits] shortcode.
+
+The number of visits on an affiliate's link can be shown with the [affiliates_visits] shortcode.
 
 Your affiliates will want to know how much they will and have earned and how many referrals they have made.
 
@@ -363,6 +381,11 @@ See [Affiliates Screenshots](http://www.itthinx.com/plugins/affiliates/affiliate
 
 == Changelog ==
 
+= 1.3.7 =
+* added [affiliates_hits] and [affiliates_visits] shortcodes
+* fixed bug when affiliate is selected on Visits & Referrals screen when affiliate is given in filters
+* fixed bug in Affiliates & Referrals screen when date and affiliate is given in filters
+
 = 1.3.6 =
 * added the option to change the default Affiliates URL parameter name from 'affiliates' to something else
 * added Affiliates URL parameter name option to options page
@@ -429,6 +452,10 @@ See [Affiliates Screenshots](http://www.itthinx.com/plugins/affiliates/affiliate
 * Initial release (tested & working on production sites).
 
 == Upgrade Notice ==
+
+= 1.3.7 =
+* added [affiliates_hits] and [affiliates_visits] shortcodes
+* fixed bugs in admin screens for some filter settings
 
 = 1.3.6 =
 * Added the possibility to change the affiliate URL parameter name: new setting in Affiliates > Options.
