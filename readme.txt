@@ -4,7 +4,7 @@ Donate link: http://www.itthinx.com/plugins/affiliates
 Tags: ads, advertising, affiliate, affiliate marketing, affiliate plugin, affiliate tool, affiliates, bucks, contact form, crm, earn money, e-commerce, lead, link, marketing, money, online sale, order, partner, referral, referral links, referrer, shopping cart, sales, site, track, transaction, wordpress, contact form, contact form 7, digital downloads, easy digital downloads, eshop, jigowatt, jigoshop, paypal, s2Member, TheCartPress, woocommerce, woothemes, wp e-commerce, Ecwid
 Requires at least: 3.0
 Tested up to: 3.4.1
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPLv3
 
 The Affiliates plugin provides the right tools to maintain an Affiliate Marketing Program.
@@ -393,6 +393,9 @@ See [Affiliates Screenshots](http://www.itthinx.com/plugins/affiliates/affiliate
 
 == Changelog ==
 
+= 2.1.2 =
+* Dropped use of visualize for stats graphs, using flot instead.
+
 = 2.1.1 =
 * Added shortcode to render the referrer's id.
 
@@ -491,6 +494,9 @@ See [Affiliates Screenshots](http://www.itthinx.com/plugins/affiliates/affiliate
 * Initial release (tested & working on production sites).
 
 == Upgrade Notice ==
+
+= 2.1.2 =
+* Upgrade to get much improved stats graphics on the Affiliates Overview. Also adds the option to show stats for a given amount of days back.
 
 = 2.1.1 =
 * New shortcode to render the referrer's id.
