@@ -1,47 +1,46 @@
 <?php
 /**
  * class-affiliates-options.php
- * 
+ *
  * Copyright (c) 2010, 2011 "kento" Karim Rahimpur www.itthinx.com
- * 
+ *
  * This code is released under the GNU General Public License.
  * See COPYRIGHT.txt and LICENSE.txt.
- * 
+ *
  * This code is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
- * 
+ *
  * This header and all notices must be kept intact.
- * 
+ *
  * @author Karim Rahimpur
  * @package affiliates
  * @since affiliates 1.0.0
  */
 
+if ( !defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Affiliates options
  */
 class Affiliates_Options {
-	
-	/**
-	 * Create
-	 */
-	function Affiliates_Options() {
-	}
-	
+
 	/**
 	 * Returns the value of a setting.
-	 * 
+	 *
 	 * @param string $option the option id
 	 * @param mixed $default default value to retrieve if option is not set
-	 * @return option value, $default if set or null
+	 *
+	 * @return mixed option value, $default if set or null
 	 */
 	function get_option( $option, $default = null ) {
-		
+
 		$current_user = wp_get_current_user();
 		$value = null;
-		
+
 		if ( !empty( $current_user ) ) {
 			$options = get_option( 'affiliates_plugin' );
 			if ( is_array( $options ) && isset( $options[$current_user->ID] ) && is_array( $options[$current_user->ID] ) )	{
@@ -50,12 +49,12 @@ class Affiliates_Options {
 				$value = null;
 			}
 		}
-		if ( $value == null ) {
+		if ( $value === null ) {
 			$value = $default;
 		}
 		return $value;
 	}
-	
+
 	/**
 	 * Updates a setting.
 	 *
@@ -73,10 +72,10 @@ class Affiliates_Options {
 			update_option( 'affiliates_plugin', $options );
 		}
 	}
-	
+
 	/**
 	 * Deletes a setting.
-	 * 
+	 *
 	 * @param string $option the option's id
 	 */
 	function delete_option( $option ) {
@@ -89,7 +88,7 @@ class Affiliates_Options {
 			}
 		}
 	}
-	
+
 	/**
 	 * Deletes all settings.
 	 */
@@ -97,4 +96,3 @@ class Affiliates_Options {
 		delete_option( 'affiliates_plugin' );
 	}
 }
-?>
